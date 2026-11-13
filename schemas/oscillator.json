@@ -204,6 +204,16 @@
                     "type": "number",
                     "exclusiveMinimum": 0
                 },
+                "frequencyRange": {
+                    "description": "Frequency range the part can be configured to, in Hz: the programmable span of a factory-programmed blank or a DCXO (e.g. a 1-26 MHz SiT3901 is {minimum: 1e6, maximum: 2.6e7}). For a part sold at one fixed frequency use `frequency`; a part may carry both (an ordered frequency within its range).",
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["minimum", "maximum"],
+                    "properties": {
+                        "minimum": {"type": "number", "exclusiveMinimum": 0},
+                        "maximum": {"type": "number", "exclusiveMinimum": 0}
+                    }
+                },
                 "mode": {
                     "$ref": "./utils.json#/$defs/oscillatorMode"
                 },

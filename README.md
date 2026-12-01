@@ -4,7 +4,7 @@
 
 A vendor-neutral JSON Schema (draft 2020-12) data model for **time-base
 components**: frequency-control products (quartz crystals, ceramic
-resonators, XO / TCXO / VCXO / OCXO, MEMS and silicon-RC oscillators,
+resonators, XO / TCXO / VCXO / OCXO, MEMS, silicon-RC and silicon-CMOS oscillators,
 programmable oscillators), **555-class timers** and **set/reset latches** —
 plus the simulator-agnostic ideal `behavioral` blocks (periodic source /
 one-shot / latch) that make PWM, peak-current-mode, constant-on-time and
@@ -39,7 +39,7 @@ bound part are all valid — datasheet requireds apply only once
 
 | Family | Orderable parts | Ideal behavioral atom |
 |---|---|---|
-| `oscillator` | quartz crystals, ceramic resonators, XO/TCXO/VCXO/OCXO, MEMS, silicon-RC, programmable | periodic source: sawtooth/triangle/square/sine, optional VCO (`frequencyControl`) |
+| `oscillator` | quartz crystals, ceramic resonators, XO/TCXO/VCXO/OCXO, MEMS, silicon-RC, silicon-CMOS, programmable | periodic source: sawtooth/triangle/square/sine, optional VCO (`frequencyControl`) |
 | `timer` | 555 class (bipolar/CMOS/precision/programmable) | monostable one-shot (constant-on-time) / astable |
 | `latch` | discrete SR latches (74HC279 class) | set/reset memory with independent thresholds and required `dominance` |
 

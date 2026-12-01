@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 TDAS is a **schema repository**. It defines the **Timing Devices Agnostic
 Structure**: a JSON Schema 2020-12 specification for time-base components —
 frequency-control products (quartz crystals, ceramic resonators, XO / TCXO /
-VCXO / OCXO, MEMS, silicon-RC, programmable oscillators), 555-class timers,
+VCXO / OCXO, MEMS, silicon-RC, silicon-CMOS, programmable oscillators), 555-class timers,
 and SR latches — each family carrying both datasheet fields for orderable
 parts and a simulator-agnostic ideal `behavioral` block (the control atoms
 of PEAS-RFC 0001: periodic source / one-shot / latch). Work here is editing

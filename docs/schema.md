@@ -44,7 +44,7 @@ distributor filter columns plus headline datasheet specs, nothing derived:
 
 | Field | Unit | Notes |
 |---|---|---|
-| `technology` | enum | `quartzCrystal`, `ceramicResonator` (bare resonators), `crystalOscillator`, `tcxo`, `vcxo`, `ocxo`, `mems`, `siliconRC`, `programmable` (covers pin-selectable + DCXO). VCTCXO = `tcxo` + `pullRange`. |
+| `technology` | enum | `quartzCrystal`, `ceramicResonator` (bare resonators), `crystalOscillator`, `tcxo`, `vcxo`, `ocxo`, `mems`, `siliconRC`, `siliconCMOS` (all-silicon, no quartz/MEMS, ppm-class), `programmable` (covers pin-selectable + DCXO). VCTCXO = `tcxo` + `pullRange`. |
 | `frequency` | Hz | nominal output / resonant frequency |
 | `mode` | enum | `fundamental`, `overtone3/5/7` (quartz only) |
 | `outputType` | enum | `cmos`, `lvds`, `lvpecl`, `hcsl`, `clippedSine`, `sine`, `none` (bare resonator) |

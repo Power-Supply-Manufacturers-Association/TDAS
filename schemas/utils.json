@@ -109,7 +109,7 @@
         },
         "oscillatorTechnology": {
             "title": "oscillatorTechnology",
-            "description": "Resonator / oscillator technology class. quartzCrystal and ceramicResonator are BARE resonators (no active circuit: loadCapacitance / equivalentSeriesResistance / resonantImpedance / builtInCapacitance apply, supply does not); all other values are complete oscillators. programmable covers factory-programmed blanks, pin-selectable XOs and DCXOs (the mechanism does not change the parametric surface). Compound classes are combinations, not new values: TCXO + pullRange = VCTCXO. Deliberately OUT of scope: RTC modules (calendar ICs — CTAS territory), clock generators / buffers / jitter attenuators (clock distribution, not a time base), RF VCOs and SAW devices (RF synthesis/remote-control, no converter role).",
+            "description": "Resonator / oscillator technology class. quartzCrystal and ceramicResonator are BARE resonators (no active circuit: loadCapacitance / equivalentSeriesResistance / resonantImpedance / builtInCapacitance apply, supply does not); all other values are complete oscillators. programmable covers factory-programmed blanks, pin-selectable XOs and DCXOs (the mechanism does not change the parametric surface). siliconCMOS is a complete oscillator whose frequency reference is an on-die CMOS circuit (e.g. an LC or harmonic oscillator, often compensated on chip) with no quartz, MEMS or ceramic resonator and ppm-class stability; siliconRC is the percent-class RC relaxation oscillator. Compound classes are combinations, not new values: TCXO + pullRange = VCTCXO. Deliberately OUT of scope: RTC modules (calendar ICs — CTAS territory), clock generators / buffers / jitter attenuators (clock distribution, not a time base), RF VCOs and SAW devices (RF synthesis/remote-control, no converter role).",
             "type": "string",
             "enum": [
                 "quartzCrystal",
@@ -120,6 +120,7 @@
                 "ocxo",
                 "mems",
                 "siliconRC",
+                "siliconCMOS",
                 "programmable"
             ]
         },

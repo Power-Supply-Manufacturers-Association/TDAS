@@ -1,0 +1,70 @@
+{
+    "inputs": {
+        "designRequirements": {
+            "name": "Low-jitter LVCMOS reference clock, 25 ppm, -40 to 105 C",
+            "deviceType": "oscillator",
+            "frequency": {
+                "nominal": 25000000.0
+            },
+            "maximumFrequencyStability": 2.5e-05
+        }
+    },
+    "oscillator": {
+        "manufacturerInfo": {
+            "name": "Texas Instruments",
+            "reference": "CDC6C",
+            "status": "production",
+            "datasheetInfo": {
+                "part": {
+                    "partNumber": "CDC6C"
+                },
+                "electrical": {
+                    "technology": "baw",
+                    "frequencyRange": {
+                        "minimum": 250000.0,
+                        "maximum": 200000000.0
+                    },
+                    "outputType": "cmos",
+                    "frequencyStability": 2.5e-05
+                },
+                "thermal": {
+                    "operatingTemperature": {
+                        "minimum": -40.0,
+                        "maximum": 105.0
+                    }
+                },
+                "provenance": [
+                    {
+                        "source": "manufacturerParametric",
+                        "sourceName": "Texas Instruments parametric search",
+                        "sourceUrl": "https://www.ti.com/selectionmodel/api/gpn/result-list?destinationId=3386&destinationType=GPT&mode=parametric&locale=en-US",
+                        "retrievedDate": "2026-11-07",
+                        "fields": [
+                            "electrical.frequencyRange",
+                            "electrical.frequencyStability",
+                            "electrical.outputType",
+                            "manufacturerInfo.status",
+                            "part.partNumber",
+                            "thermal.operatingTemperature"
+                        ],
+                        "verification": "valuesReadFromSource",
+                        "verificationDate": "2026-11-07"
+                    },
+                    {
+                        "source": "manufacturerParametric",
+                        "sourceName": "Texas Instruments product page",
+                        "sourceUrl": "https://www.ti.com/product/CDC6C",
+                        "retrievedDate": "2026-12-06",
+                        "fields": [
+                            "electrical.technology"
+                        ],
+                        "verification": "valuesReadFromSource",
+                        "verificationDate": "2026-12-06",
+                        "verificationMethod": "The page names the part a low-power, low-jitter, bulk-acoustic-wave (BAW), fixed-frequency LVCMOS oscillator."
+                    }
+                ]
+            }
+        }
+    },
+    "outputs": []
+}
